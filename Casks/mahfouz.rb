@@ -1,8 +1,8 @@
 cask "mahfouz" do
-  version "0.31.0"
-  sha256 "874a6515315dffd5ee26b922e90570fabba3a5476ecb513629361a4ec95732f4"
+  version "0.32.0"
+  sha256 "35c8e4ee8d933990998359ae0cf18ea91df1cd2d2ee7386d9a14c2636399c93b"
 
-  url "https://github.com/mahfouz-app/homebrew-tap/releases/download/mahfouz-v0.31.0/Mahfouz_#{version}_aarch64.dmg"
+  url "https://github.com/mahfouz-app/homebrew-tap/releases/download/mahfouz-v0.32.0/Mahfouz_#{version}_aarch64.dmg"
   name "Mahfouz"
   desc "Cross-platform Markdown PKM"
   homepage "https://mahfouz.app"
