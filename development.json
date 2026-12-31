@@ -1,16 +1,16 @@
 {
-  "version": "26.12.31-2",
-  "notes": "https://github.com/mahfouz-app/app/compare/v0.35.0...ce58ce54fb7d593cbaf44becc80632812f77459c",
+  "version": "26.12.31-3",
+  "notes": "https://github.com/mahfouz-app/app/compare/v0.35.0...4dc48b9df63e49ad1db76115f5e804ff5890388e",
   "pub_date": "2026-12-31T00:00:00Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTazlDQ2c5dGUwcTJSOS85TmJQZENhazY3L0I4S3NhR2JWSEtQbFpmTVpzTTI5aUF5NElsanR1ZGdFRGdESUxmRTFUd2ZYQ0cvWFE3ZWxIcWtlWlVIWnJQTTNnNTgwR2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzIyMjQwCWZpbGU6TWFoZm91ei5hcHAudGFyLmd6CmIwV3o2eHRCYysybDVpdGJhUDF2LzM5YXBaTFlKeFNMbEQ0RmxMODJxZFZ2aUlFeHdReEpqNm1QTU5HblNraGZXcVpPNTNRUFNUVkY0cGREcTd6a0R3PT0K",
-      "url": "https://github.com/mahfouz-app/homebrew-tap/releases/download/mahfouz-dev-v26.12.31-2/Mahfouz_26.12.31-2_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTazlDQ2c5dGUwcXo0SnZwd21XUjI2QjdJK0FCT0NGMjJrMko3eGpvRVlweGxUUjZBb2UvcENDUitsOGJCekI2Y0FyNmQ1RGtjcjZJTkF1RjJnYWVic0NKejVXUWNXMWdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzIzMDQ4CWZpbGU6TWFoZm91ei5hcHAudGFyLmd6ClRFK2R4RmU1Mmt6OW9Wd3plSDUwZ2Vmc1lDc2MrTXhLVk5PZnVyTmZOcFJpMFZVZS9OWkluV1BiczZTem4vQmh0c3IrWVUyOUM3VzluN3JNK1h2K0RRPT0K",
+      "url": "https://github.com/mahfouz-app/homebrew-tap/releases/download/mahfouz-dev-v26.12.31-3/Mahfouz_26.12.31-3_aarch64.app.tar.gz"
     }
   },
-  "commit": "ce58ce54fb7d593cbaf44becc80632812f77459c",
+  "commit": "4dc48b9df63e49ad1db76115f5e804ff5890388e",
   "base": "0.35.0",
   "downloads": {
-    "macos-aarch64": "https://github.com/mahfouz-app/homebrew-tap/releases/download/mahfouz-dev-v26.12.31-2/Mahfouz_26.12.31-2_aarch64.dmg"
+    "macos-aarch64": "https://github.com/mahfouz-app/homebrew-tap/releases/download/mahfouz-dev-v26.12.31-3/Mahfouz_26.12.31-3_aarch64.dmg"
   }
 }
